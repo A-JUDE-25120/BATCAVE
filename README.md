@@ -10,14 +10,5 @@ Each project has its own in-depth documentation explaining each feature and how 
 
 | Project Name | Core Components | Focus | Status |
 | :--- | :--- | :--- | :--- |
-| **[4-Axis Robotic Arm](#)** | C++, Computer Vision, Microcontrollers | Kinematics & Grippers | 🔄 Iterating |
-
-
+| **[DUMMY](#)** | Kinematics, ROS, RTOS | Test Dummy | 🔄 Iterating |
 ---
-
-## Project Deep Dives
-
-###  4-Axis Robotic Arm
-A custom-designed manipulator arms system utilizing gripper mechanism and computer vision integration.
-* **The Blueprint:** Features real-time tracking logic, inverse kinematics implementations, and optimized joint torque curves.
-* **State:** Tuning physical tolerances on the rack-and-pinion assembly.
