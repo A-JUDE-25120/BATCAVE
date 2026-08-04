@@ -8,7 +8,10 @@ Each project has its own in-depth documentation explaining each feature and how 
 
 ## The Manifest
 
-| Project Name | Core Components | Focus | Status |
-| :--- | :--- | :--- | :--- |
-| **[DUMMY](#)** | Kinematics, ROS, RTOS | Test Dummy | 🔄 Iterating |
+| Project Name | Core Components | Focus |
+| :--- | :--- | :--- |
+| **[DRIVERS](#)** | Drivers | Gallery of various Drivers |
+| **[DUMMY](#)** | Kinematics, ROS, RTOS | Test Dummy |
+| **[HERBIE](#)** | Comp Vision, AI Integration | AI Assistant |
+| **[PRESS PROVEN](#)** | SLAM, Computer Vision | Learning and Perfecting SLAM & Computer Vision for future projects |
 ---
